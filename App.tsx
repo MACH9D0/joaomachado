@@ -5,18 +5,14 @@ import { SkillCard } from './components/SkillCard';
 import { ProjectCard } from './components/ProjectCard';
 import { ProjectModal } from './components/ProjectModal';
 import { NetworkBackground } from './components/NetworkBackground';
-import { Services } from './components/Services';
 import { SkillCategory, Project } from './types';
-import { Linkedin, Mail, ShieldAlert, Copy, Check, Briefcase, GraduationCap, Phone, MessageCircle } from 'lucide-react';
+import { Linkedin, Mail, ShieldAlert, Copy, Check, Briefcase, GraduationCap } from 'lucide-react';
 
 const App: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [emailCopied, setEmailCopied] = useState(false);
   
   const contactEmail = "machadojoao2001@gmail.com";
-  const phone = "351938005191";
-  const phoneDisplay = "938 005 191";
-  const zaaskUrl = "https://www.zaask.pt/user/joaomachadoinformaticasantotirso";
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(contactEmail);
@@ -102,15 +98,12 @@ const App: React.FC = () => {
           {/* Hero Section */}
           <Hero />
 
-          {/* Services Section */}
-          <Services contactEmail={contactEmail} zaaskUrl={zaaskUrl} phone={phone} phoneDisplay={phoneDisplay} />
-
           {/* About Section */}
           <section id="sobre" className="py-20 md:py-32 border-b border-cyber-dim/10 bg-cyber-bg/80 backdrop-blur-md rounded-xl my-8 p-8 border border-cyber-dim/20 shadow-lg">
             <div className="flex flex-col md:flex-row gap-12 items-start">
               <div className="md:w-1/2">
                 <h2 className="section-title text-3xl font-mono font-bold text-white mb-8 flex items-center">
-                  <span className="text-cyber-neon mr-2">02.</span> Sobre Mim
+                  <span className="text-cyber-neon mr-2">01.</span> Sobre Mim
                 </h2>
                 <div className="space-y-4 text-lg">
                   <p>
@@ -121,9 +114,6 @@ const App: React.FC = () => {
                   </p>
                   <p>
                     O meu objetivo é compreender não apenas como construir redes robustas, mas também como defendê-las contra ameaças modernas. Passo o meu tempo livre a configurar laboratórios, a estudar Linux e a explorar novas ferramentas de segurança.
-                  </p>
-                  <p>
-                    Em paralelo, presto <span className="text-cyber-neon">serviços de informática a particulares e pequenos negócios</span> na zona de Santo Tirso, com o mesmo cuidado que uso nas empresas.
                   </p>
                 </div>
               </div>
@@ -153,7 +143,7 @@ const App: React.FC = () => {
           {/* Experience & Education Section */}
           <section id="experiencia" className="py-20 md:py-32">
             <h2 className="text-3xl font-mono font-bold text-white mb-12 flex items-center w-full">
-              <span className="text-cyber-neon mr-2">03.</span> Experiência & Educação
+              <span className="text-cyber-neon mr-2">02.</span> Experiência & Educação
               <span className="ml-4 h-px bg-cyber-dim/30 flex-grow max-w-xs"></span>
             </h2>
             
@@ -286,7 +276,7 @@ const App: React.FC = () => {
           {/* Skills Section */}
           <section id="skills" className="py-20 md:py-32">
              <h2 className="text-3xl font-mono font-bold text-white mb-12 flex items-center w-full">
-              <span className="text-cyber-neon mr-2">04.</span> Competências Técnicas
+              <span className="text-cyber-neon mr-2">03.</span> Competências Técnicas
               <span className="ml-4 h-px bg-cyber-dim/30 flex-grow max-w-xs"></span>
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -299,7 +289,7 @@ const App: React.FC = () => {
           {/* Lab/Projects Section */}
           <section id="lab" className="py-20 md:py-32">
             <h2 className="text-3xl font-mono font-bold text-white mb-12 flex items-center w-full">
-              <span className="text-cyber-neon mr-2">05.</span> Home Lab
+              <span className="text-cyber-neon mr-2">04.</span> Home Lab
               <span className="ml-4 h-px bg-cyber-dim/30 flex-grow max-w-xs"></span>
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -315,34 +305,15 @@ const App: React.FC = () => {
 
           {/* Contact Section */}
           <section id="contacto" className="py-20 md:py-32 text-center max-w-2xl mx-auto bg-cyber-dark/60 backdrop-blur-md p-8 rounded-xl border border-cyber-dim/20 my-8 shadow-[0_0_30px_rgba(69,162,158,0.1)]">
-            <h2 className="text-cyber-neon font-mono mb-4 text-lg">06. O que se segue?</h2>
+            <h2 className="text-cyber-neon font-mono mb-4 text-lg">05. O que se segue?</h2>
             <h3 className="text-4xl font-bold text-white mb-6">Entre em Contacto</h3>
             <p className="text-cyber-text mb-10 text-lg">
-              Precisa de ajuda com o computador, a rede ou o Microsoft 365 da sua empresa? Ligue, mande mensagem pelo WhatsApp ou envie-me um e-mail com uma breve descrição, e respondo com um orçamento sem compromisso. Também gosto de trocar ideias sobre redes e segurança.
+              Estou sempre aberto a novas oportunidades na área de administração de sistemas, redes e segurança, ou apenas para trocar ideias sobre tecnologia. A minha caixa de entrada está sempre aberta.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-4">
-              <a
-                href={`https://wa.me/${phone}`}
-                target="_blank"
-                rel="noreferrer"
-                className="w-full sm:w-auto inline-flex justify-center items-center px-8 py-4 border border-cyber-neon text-cyber-bg bg-cyber-neon font-mono font-bold transition-all duration-300 rounded hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(102,252,241,0.6)]"
-              >
-                <MessageCircle className="mr-2 w-5 h-5" />
-                WhatsApp
-              </a>
-              <a
-                href={`tel:+${phone}`}
-                className="w-full sm:w-auto inline-flex justify-center items-center px-8 py-4 border border-cyber-neon text-cyber-neon font-mono font-bold transition-all duration-300 rounded hover:bg-cyber-neon/10 hover:-translate-y-1"
-              >
-                <Phone className="mr-2 w-5 h-5" />
-                {phoneDisplay}
-              </a>
-            </div>
-
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a 
-                href={`mailto:${contactEmail}?subject=Contacto via site`}
+                href={`mailto:${contactEmail}?subject=Contacto via Portfolio`}
                 className="w-full sm:w-auto inline-flex justify-center items-center px-8 py-4 border border-cyber-neon text-cyber-bg bg-cyber-neon font-mono font-bold transition-all duration-300 rounded hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(102,252,241,0.6)]"
               >
                 <Mail className="mr-2 w-5 h-5" />
@@ -364,13 +335,9 @@ const App: React.FC = () => {
         {/* Footer */}
         <footer className="bg-cyber-dark/90 backdrop-blur py-8 text-center border-t border-cyber-dim/20 relative z-10">
           <div className="flex justify-center space-x-8 mb-6">
-            <a href="https://www.linkedin.com/in/jo%C3%A3o-machado-518802172/" target="_blank" rel="noreferrer" className="text-cyber-text hover:text-cyber-neon hover:drop-shadow-[0_0_8px_rgba(102,252,241,0.8)] transform hover:-translate-y-1 transition-all">
+            <a href="https://www.linkedin.com/in/joaomachado-sysadmin/" target="_blank" rel="noreferrer" className="text-cyber-text hover:text-cyber-neon hover:drop-shadow-[0_0_8px_rgba(102,252,241,0.8)] transform hover:-translate-y-1 transition-all">
               <Linkedin className="w-6 h-6" />
             </a>
-          </div>
-          {/* Selo de validação Zaask */}
-          <div className="flex justify-center mb-6">
-            <a target="_blank" href="https://www.zaask.pt/user/joaomachadoinformaticasantotirso"><img src="https://www.zaask.pt/widget?user=1097737&widget=pro-findme" alt="" /></a>
           </div>
           <p className="font-mono text-sm text-cyber-dim">
             System secured. &copy; 2026 João Machado
