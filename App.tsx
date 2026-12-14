@@ -23,33 +23,33 @@ const App: React.FC = () => {
   // --- Data ---
   const skillCategories: SkillCategory[] = [
     {
-      title: "Sistemas & Microsoft",
+      title: "Sistemas & Virtualização",
       skills: [
-        { name: "Windows Server & Active Directory", icon: "Server" },
-        { name: "Group Policy (GPO)", icon: "ShieldCheck" },
-        { name: "Microsoft 365 & Exchange Online", icon: "Cloud" },
-        { name: "Entra ID & Azure", icon: "Cloud" },
-        { name: "Virtualização Hyper-V", icon: "Database" },
+        { name: "Windows Server, AD & GPO", icon: "Server" },
+        { name: "VMware vSphere & Hyper-V", icon: "Database" },
+        { name: "Microsoft 365 & Entra ID", icon: "Cloud" },
+        { name: "Azure (fundamentos)", icon: "Cloud" },
+        { name: "Linux (Ubuntu)", icon: "Terminal" },
       ]
     },
     {
       title: "Redes & Segurança",
       skills: [
         { name: "TCP/IP, DNS & DHCP", icon: "Network" },
-        { name: "VLANs & Switching", icon: "Network" },
-        { name: "Firewalls & VPNs", icon: "ShieldCheck" },
-        { name: "Linux (Kali / Ubuntu)", icon: "Terminal" },
+        { name: "VLANs, Switching & Routing", icon: "Network" },
+        { name: "Firewalls, VPN & Wi-Fi", icon: "ShieldCheck" },
+        { name: "Controlo de acessos & Hardening", icon: "ShieldAlert" },
         { name: "Cisco Packet Tracer", icon: "Network" },
       ]
     },
     {
-      title: "Monitorização & ITSM",
+      title: "Operações & Automação",
       skills: [
-        { name: "Zabbix", icon: "Cpu" },
-        { name: "Wazuh (SIEM)", icon: "ShieldAlert" },
-        { name: "ServiceNow, GLPI & OTRS", icon: "Wrench" },
-        { name: "PowerShell & Python", icon: "Code2" },
-        { name: "Hardware & Troubleshooting", icon: "Wrench" },
+        { name: "Patching & Monitorização (Zabbix, Wazuh)", icon: "Cpu" },
+        { name: "Backup & Disaster Recovery", icon: "Database" },
+        { name: "PowerShell, Bash, Python & SQL", icon: "Code2" },
+        { name: "ITSM (ServiceNow, GLPI, OTRS)", icon: "Wrench" },
+        { name: "Migrações & Documentação técnica", icon: "Wrench" },
       ]
     }
   ];
@@ -115,7 +115,7 @@ const App: React.FC = () => {
                 </h2>
                 <div className="space-y-4 text-lg">
                   <p>
-                    Atualmente, sou <span className="text-cyber-neon">Administrador de Sistemas e Técnico de Suporte de TI</span> num grupo empresarial, depois de vários anos a resolver diariamente problemas de hardware, software e redes em ambiente hospitalar e empresarial.
+                    Sou <span className="text-cyber-neon">Administrador de Sistemas</span> com cerca de 4 anos de experiência em ambientes hospitalares e empresariais onde a disponibilidade dos serviços é crítica. Administro Windows Server, Active Directory e Linux sobre plataformas de virtualização (VMware, Hyper-V), e já conduzi implementações de domínios, migrações de bastidores e projetos de renovação tecnológica.
                   </p>
                   <p>
                     No entanto, a minha verdadeira paixão reside na infraestrutura que conecta o mundo. Sou estudante de <span className="text-cyber-neon">Redes e Segurança Informática no IPCA</span>, onde aprofundo os meus conhecimentos em cibersegurança ofensiva e defensiva.
@@ -176,10 +176,9 @@ const App: React.FC = () => {
                         <span className="text-cyber-dim text-xs mt-1">Novembro 2026 – Presente</span>
                       </div>
                       <ul className="text-sm text-cyber-text space-y-2">
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Administração da infraestrutura de TI do grupo: servidores, rede e postos de trabalho.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Gestão de contas, permissões e acessos de utilizadores.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Suporte técnico a utilizadores, presencial e remoto, com registo e acompanhamento de pedidos.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Criação de documentação técnica e de uma base de conhecimento com os procedimentos operacionais.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Administro a infraestrutura de TI do grupo: servidores Windows, Active Directory, Microsoft 365 e rede.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Estruturo o manual de operações e a base de conhecimento de TI, com procedimentos, configurações e inventário documentados.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Asseguro o suporte técnico aos utilizadores e o diagnóstico de incidentes de sistemas e rede.</span></li>
                       </ul>
                     </div>
                   </div>
@@ -193,18 +192,18 @@ const App: React.FC = () => {
                       <div className="flex flex-col mb-4">
                         <h4 className="font-bold text-lg text-white">Técnico de Sistemas e Tecnologias de Informação</h4>
                         <span className="text-cyber-neon font-mono text-sm">Unidade de saúde (setor público)</span>
-                        <span className="text-cyber-dim text-xs mt-1">Junho 2025 – 2026 | Santo Tirso, Portugal</span>
+                        <span className="text-cyber-dim text-xs mt-1">Junho 2025 – Outubro 2026 | Santo Tirso, Portugal</span>
                       </div>
                       <ul className="text-sm text-cyber-text space-y-2">
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Instalação, configuração e manutenção de hardware e software em ambiente hospitalar, incluindo servidores, workstations, dispositivos de comunicação e periféricos.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Administração e monitorização de infraestruturas tecnológicas críticas, garantindo disponibilidade, integridade e confidencialidade dos sistemas de saúde.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Prestação de suporte técnico presencial e remoto a centenas de utilizadores, com diagnóstico e resolução eficiente de incidentes.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Gestão de GPOs (Group Policy Objects) para configuração centralizada de políticas de segurança, restrições de acesso e standardização de ambientes de trabalho.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Implementação e gestão de políticas de segurança da informação: backups, controlo de acessos e recuperação de desastres.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Desenvolvimento de scripts PowerShell para automatização de tarefas operacionais recorrentes, reduzindo erros manuais e aumentando eficiência.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Participação ativa em projetos de renovação tecnológica e integração de novos sistemas clínicos e administrativos.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Elaboração de documentação técnica e manutenção de registos de configurações e procedimentos operacionais.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Planeamento e execução de planos de manutenção preventiva e corretiva dos sistemas informáticos.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Administrei servidores Windows Server e ambientes virtualizados (VMware, Hyper-V) que suportam sistemas clínicos críticos, garantindo disponibilidade, integridade e confidencialidade.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Executei planos de patching e manutenção preventiva e corretiva em servidores e postos de trabalho.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Monitorizei a infraestrutura e atuei como ponto de escalonamento para incidentes complexos de sistemas e rede.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Implementei políticas de segurança da informação: backups, controlo de acessos e recuperação de desastres.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Implementei domínios Active Directory e geri GPOs para centenas de utilizadores: políticas de segurança, restrições de acesso e standardização dos postos de trabalho.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Planeei e executei migrações de bastidores e projetos de renovação tecnológica, integrando novos sistemas clínicos e administrativos com impacto mínimo na operação.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Automatizei tarefas operacionais recorrentes com scripts PowerShell, reduzindo erros manuais e tempo de execução.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Geri a rede da unidade (VLANs, DNS/DHCP, firewalls, VPN) e resolvi incidentes de conectividade entre serviços.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Documentei configurações, arquiteturas e procedimentos operacionais das soluções implementadas.</span></li>
                       </ul>
                     </div>
                   </div>
@@ -221,12 +220,10 @@ const App: React.FC = () => {
                         <span className="text-cyber-dim text-xs mt-1">Julho 2024 – Junho 2025 | Santo Tirso, Portugal</span>
                       </div>
                       <ul className="text-sm text-cyber-text space-y-2">
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Suporte técnico presencial e remoto a utilizadores em ambiente de saúde pública, abrangendo mais de 300 equipamentos.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Instalação, manutenção e substituição de hardware: computadores, portáteis, impressoras e acessórios de rede.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Apoio e coordenação na execução de atualizações de software em massa (Windows Update, patches de segurança).</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Configuração e administração de servidores Windows Server, gestão de utilizadores em Active Directory.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Suporte técnico a impressoras de rede (configuração, diagnóstico e resolução de avarias).</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Deslocações a diferentes unidades de saúde para resolução de incidentes críticos no terreno.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Coordenei a distribuição em massa de atualizações e patches de segurança Windows num parque de mais de 300 equipamentos.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Configurei e administrei servidores Windows Server e geri utilizadores em Active Directory.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Resolvi incidentes críticos no terreno em várias unidades de saúde, em suporte presencial e remoto.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Instalei, mantive e substituí hardware e equipamentos de rede, incluindo impressoras de rede.</span></li>
                       </ul>
                     </div>
                   </div>
@@ -238,18 +235,16 @@ const App: React.FC = () => {
                     </div>
                     <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-cyber-dark/80 backdrop-blur p-6 rounded-lg border border-cyber-dim/20 hover:border-cyber-dim/50 transition-colors">
                       <div className="flex flex-col mb-4">
-                        <h4 className="font-bold text-lg text-white">Técnico de Informática (Estágio)</h4>
+                        <h4 className="font-bold text-lg text-white">Técnico de Informática (Estágio Profissional)</h4>
                         <span className="text-cyber-neon font-mono text-sm">Loja e serviços de informática</span>
                         <span className="text-cyber-dim text-xs mt-1">Setembro 2020 – Agosto 2021 | Santo Tirso, Portugal</span>
                       </div>
                       <ul className="text-sm text-cyber-text space-y-2">
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Análise, reparação e montagem de computadores, POS, portáteis e servidores para clientes empresariais.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Instalação e configuração de redes locais (LAN/Wi-Fi), incluindo cablagem estruturada e configuração de switches e routers.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Configuração de sistemas de faturação (Primavera, PHC) e assistência a clientes na sua utilização.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Instalação e configuração de sistemas de videovigilância (CCTV) para clientes comerciais.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Gestão de infraestruturas informáticas de empresas clientes (manutenção de servidores, backups, segurança).</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Suporte remoto e atendimento ao balcão; emissão de faturas e gestão de documentos fiscais (SAFT).</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Responsável pela orientação de estagiários, transmitindo boas práticas técnicas.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Geri a infraestrutura de TI de clientes empresariais: manutenção de servidores, backups e segurança.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Projetei e instalei redes locais (LAN/Wi-Fi) em clientes: cablagem estruturada, switches e routers.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Implementei sistemas de faturação (Primavera, PHC) e videovigilância (CCTV), com formação aos utilizadores.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Diagnostiquei e reparei servidores, computadores e POS de clientes empresariais.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Orientei estagiários, transmitindo boas práticas técnicas.</span></li>
                       </ul>
                     </div>
                   </div>
@@ -271,10 +266,26 @@ const App: React.FC = () => {
                       <div className="flex flex-col mb-2">
                         <h4 className="font-bold text-lg text-white">Redes e Segurança Informática</h4>
                         <span className="text-cyber-neon font-mono text-sm">IPCA / ETeSP</span>
-                        <span className="text-cyber-dim text-xs mt-1">Em curso</span>
+                        <span className="text-cyber-dim text-xs mt-1">2025 – Presente · Trabalhador-estudante</span>
                       </div>
                       <p className="text-sm text-cyber-text">
-                        Foco em arquitetura de redes, cibersegurança ofensiva e defensiva, administração de sistemas e implementação de políticas de segurança.
+                        Unidades relevantes: Administração de Redes e Sistemas, Segurança em Redes, Criptografia e Segurança Informática.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div className="flex items-center justify-center w-10 h-10 rounded-full border border-cyber-dim bg-cyber-dark text-cyber-dim shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                      <GraduationCap className="w-4 h-4" />
+                    </div>
+                    <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-cyber-dark/80 backdrop-blur p-6 rounded-lg border border-cyber-dim/20 hover:border-cyber-dim/50 transition-colors">
+                      <div className="flex flex-col mb-2">
+                        <h4 className="font-bold text-lg text-white">Gestão e Programação de Sistemas Informáticos</h4>
+                        <span className="text-cyber-neon font-mono text-sm">Curso Profissional (Nível 4 QEQ)</span>
+                        <span className="text-cyber-dim text-xs mt-1">2016 – 2019 | Santo Tirso, Portugal</span>
+                      </div>
+                      <p className="text-sm text-cyber-text">
+                        Programação (Bash, SQL, PHP, Java) e redes, concluído com estágio em contexto empresarial.
                       </p>
                     </div>
                   </div>
