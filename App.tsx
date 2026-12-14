@@ -6,7 +6,7 @@ import { ProjectCard } from './components/ProjectCard';
 import { ProjectModal } from './components/ProjectModal';
 import { NetworkBackground } from './components/NetworkBackground';
 import { SkillCategory, Project } from './types';
-import { Linkedin, Mail, ShieldAlert, Copy, Check, Briefcase, GraduationCap } from 'lucide-react';
+import { Linkedin, Mail, ShieldAlert, Copy, Check, Briefcase, GraduationCap, Award, FileDown } from 'lucide-react';
 
 const App: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
@@ -23,33 +23,41 @@ const App: React.FC = () => {
   // --- Data ---
   const skillCategories: SkillCategory[] = [
     {
-      title: "IT Support & Admin",
+      title: "Sistemas & Microsoft",
       skills: [
-        { name: "Windows Server & AD", icon: "Server" },
-        { name: "Microsoft 365 & Azure", icon: "Cloud" },
-        { name: "Hyper-V Virtualization", icon: "Database" },
-        { name: "Hardware Assembly & Repair", icon: "Wrench" },
-        { name: "System Troubleshooting", icon: "Cpu" },
+        { name: "Windows Server & Active Directory", icon: "Server" },
+        { name: "Group Policy (GPO)", icon: "ShieldCheck" },
+        { name: "Microsoft 365 & Exchange Online", icon: "Cloud" },
+        { name: "Entra ID & Azure", icon: "Cloud" },
+        { name: "Virtualização Hyper-V", icon: "Database" },
       ]
     },
     {
-      title: "Networking & Security",
+      title: "Redes & Segurança",
       skills: [
-        { name: "Linux (Kali / Ubuntu)", icon: "Terminal" },
-        { name: "TCP/IP & OSI Model", icon: "Network" },
+        { name: "TCP/IP, DNS & DHCP", icon: "Network" },
+        { name: "VLANs & Switching", icon: "Network" },
         { name: "Firewalls & VPNs", icon: "ShieldCheck" },
-        { name: "PowerShell & Python", icon: "Code2" },
+        { name: "Linux (Kali / Ubuntu)", icon: "Terminal" },
         { name: "Cisco Packet Tracer", icon: "Network" },
       ]
     },
     {
-      title: "Academic Focus",
+      title: "Monitorização & ITSM",
       skills: [
-        { name: "Network Architecture", icon: "Network" },
-        { name: "Cybersecurity Fundamentals", icon: "ShieldCheck" },
-        { name: "Offensive & Defensive Sec", icon: "ShieldAlert" },
+        { name: "Zabbix", icon: "Cpu" },
+        { name: "Wazuh (SIEM)", icon: "ShieldAlert" },
+        { name: "ServiceNow, GLPI & OTRS", icon: "Wrench" },
+        { name: "PowerShell & Python", icon: "Code2" },
+        { name: "Hardware & Troubleshooting", icon: "Wrench" },
       ]
     }
+  ];
+
+  const certifications = [
+    { name: "EF SET English Certificate — C2 Proficient", issuer: "EF SET", status: "Abr 2023", done: true },
+    { name: "MD-102: Microsoft 365 Endpoint Administrator", issuer: "Microsoft", status: "Em preparação", done: false },
+    { name: "AZ-900: Microsoft Azure Fundamentals", issuer: "Microsoft", status: "Em preparação", done: false },
   ];
 
   const projects: Project[] = [
@@ -168,8 +176,10 @@ const App: React.FC = () => {
                         <span className="text-cyber-dim text-xs mt-1">Novembro 2026 – Presente</span>
                       </div>
                       <ul className="text-sm text-cyber-text space-y-2">
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Administração de sistemas e infraestrutura de TI do grupo.</span></li>
-                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Suporte técnico a utilizadores, presencial e remoto.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Administração da infraestrutura de TI do grupo: servidores, rede e postos de trabalho.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Gestão de contas, permissões e acessos de utilizadores.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Suporte técnico a utilizadores, presencial e remoto, com registo e acompanhamento de pedidos.</span></li>
+                        <li className="flex items-start"><span className="text-cyber-neon mr-2">▸</span><span>Criação de documentação técnica e de uma base de conhecimento com os procedimentos operacionais.</span></li>
                       </ul>
                     </div>
                   </div>
@@ -269,6 +279,24 @@ const App: React.FC = () => {
                     </div>
                   </div>
                 </div>
+
+                <h3 className="text-2xl font-bold text-white mt-16 mb-8 flex items-center">
+                  <Award className="w-6 h-6 text-cyber-neon mr-3" />
+                  Certificações
+                </h3>
+                <div className="space-y-4">
+                  {certifications.map((cert, idx) => (
+                    <div key={idx} className="bg-cyber-dark/80 backdrop-blur p-5 rounded-lg border border-cyber-dim/20 hover:border-cyber-neon/50 transition-colors flex items-start justify-between gap-4">
+                      <div>
+                        <h4 className="font-bold text-white">{cert.name}</h4>
+                        <span className="text-cyber-neon font-mono text-sm">{cert.issuer}</span>
+                      </div>
+                      <span className={`shrink-0 text-xs font-mono px-2 py-1 rounded border ${cert.done ? 'border-cyber-neon/50 text-cyber-neon' : 'border-cyber-dim/40 text-cyber-dim'}`}>
+                        {cert.status}
+                      </span>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </section>
@@ -327,6 +355,27 @@ const App: React.FC = () => {
                 {emailCopied ? <Check className="mr-2 w-5 h-5" /> : <Copy className="mr-2 w-5 h-5" />}
                 {emailCopied ? "Copiado!" : "Copiar Endereço"}
               </button>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-4">
+              <a
+                href="/cv-joao-machado.pdf"
+                target="_blank"
+                rel="noreferrer"
+                className="w-full sm:w-auto inline-flex justify-center items-center px-8 py-4 border border-cyber-neon text-cyber-neon hover:bg-cyber-neon/10 font-mono font-bold transition-all duration-300 rounded hover:-translate-y-1"
+              >
+                <FileDown className="mr-2 w-5 h-5" />
+                Descarregar CV
+              </a>
+              <a
+                href="https://www.linkedin.com/in/joaomachado-sysadmin/"
+                target="_blank"
+                rel="noreferrer"
+                className="w-full sm:w-auto inline-flex justify-center items-center px-8 py-4 border border-cyber-dim text-cyber-neon hover:bg-cyber-neon/10 font-mono transition-all duration-300 rounded hover:-translate-y-1"
+              >
+                <Linkedin className="mr-2 w-5 h-5" />
+                LinkedIn
+              </a>
             </div>
           </section>
 

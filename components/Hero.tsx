@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight, FileDown } from 'lucide-react';
 
 export const Hero: React.FC = () => {
   const roles = ["Administrador de Sistemas", "Estudante de Redes e Segurança", "Network Enthusiast"];
@@ -70,7 +70,16 @@ export const Hero: React.FC = () => {
           </span>
         </div>
 
-        <div className="animate-fade-in" style={{ animationDelay: '0.3s' }}>
+        <div className="animate-fade-in flex flex-col sm:flex-row gap-4 items-center sm:items-start" style={{ animationDelay: '0.3s' }}>
+          <a
+            href="/cv-joao-machado.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center px-8 py-3 border border-cyber-neon bg-cyber-neon text-cyber-bg font-mono text-sm font-bold transition-all duration-300 rounded group hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(102,252,241,0.5)]"
+          >
+            <FileDown className="mr-2 w-4 h-4" />
+            Descarregar CV
+          </a>
           <a 
             href="#lab"
             onClick={(e) => handleSmoothScroll(e, "#lab")}
